@@ -1,0 +1,1 @@
+enzo-agent[routing,evals]>=0.1.0

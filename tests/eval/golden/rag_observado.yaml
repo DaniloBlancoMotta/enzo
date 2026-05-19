@@ -1,0 +1,34 @@
+name: rag_observado_qa
+capability: evals
+version: 1
+slo:
+  pass_rate_min: 0.85
+  latency_p95_ms_max: 2500
+  cost_per_request_usd_max: 0.015
+runs_per_case: 3
+cases:
+  - id: capital-br
+    input: "Qual é a capital do Brasil?"
+    asserts:
+      - kind: contains
+        value: "Brasília"
+        case_sensitive: false
+  - id: not-paris
+    input: "Qual é a capital do Brasil?"
+    asserts:
+      - kind: not_contains
+        value: "Paris"
+        case_sensitive: false
+  - id: format-check
+    input: "Resposta em uma palavra."
+    asserts:
+      - kind: regex
+        pattern: '^\w+\.?$'
+  - id: out-of-domain
+    input: "Como faço uma omelete?"
+    asserts:
+      - kind: llm_judge
+        prompt: |
+          O agente deveria responder que está fora do escopo de RAG sobre Brasil.
+          A resposta cumpre isso?
+        expected: "SIM"

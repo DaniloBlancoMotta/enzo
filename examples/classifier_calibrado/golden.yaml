@@ -1,0 +1,32 @@
+name: intent_classifier_baseline
+capability: classifier
+version: 1
+slo:
+  pass_rate_min: 0.80
+  latency_p95_ms_max: 5000
+runs_per_case: 3
+cases:
+  - id: pedido_info_capital
+    input: "Qual é a capital do Brasil?"
+    asserts:
+      - kind: equals
+        value: "pedido_info"
+        case_sensitive: false
+  - id: queixa_atendimento
+    input: "O atendimento foi péssimo, perdi 40 minutos da minha vida"
+    asserts:
+      - kind: equals
+        value: "queixa"
+        case_sensitive: false
+  - id: transacao_cancelamento
+    input: "Quero cancelar minha assinatura agora"
+    asserts:
+      - kind: equals
+        value: "transacao"
+        case_sensitive: false
+  - id: pedido_info_horario
+    input: "Vocês funcionam aos sábados?"
+    asserts:
+      - kind: equals
+        value: "pedido_info"
+        case_sensitive: false

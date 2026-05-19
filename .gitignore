@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+wheels/
+.installed.cfg
+*.manifest
+*.spec
+
+# Virtual envs
+.venv/
+venv/
+env/
+ENV/
+
+# Test / cov
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+# Type-check
+.mypy_cache/
+.ruff_cache/
+
+# Editor / Agent
+.vscode/
+.idea/
+.claude/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Enzo runtime
+.enzo/
+~/.enzo/
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Build artifacts of council/SDD orchestration
+_unpacked/
+_council_*.txt
+_council_*.md
+_council_topic.txt
+_r1_*.txt
+_r2_*.txt
+extracted_text.txt
+*.docx
+
+# Reports (generated, not source)
+COUNCIL_REPORT.md
+COUNCIL_DEPLOY_REPORT.md
+MATURITY_SCORECARD.md
+
+# Docs build
+site/
+docs/_build/
+
+# Secrets
+.env
+.env.*
+!.env.example

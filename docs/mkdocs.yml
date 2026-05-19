@@ -1,0 +1,62 @@
+site_name: Enzo — AI Engineering platform
+site_description: Plataforma antes de modelo. SDK Python para construir agentes de IA em produção.
+site_url: https://enzo-agent.github.io/enzo
+repo_url: https://github.com/enzo-agent/enzo
+repo_name: enzo-agent/enzo
+docs_dir: .
+
+theme:
+  name: material
+  language: pt
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - search.highlight
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Início: index.md
+  - Quickstart: quickstart.md
+  - Capítulos:
+      - 1. Plataforma antes de modelo: capitulos/01-plataforma-antes-de-modelo.md
+      - 2. Observabilidade: capitulos/02-observabilidade.md
+      - 3. Evals & Testes: capitulos/03-evals.md
+  - Conceitos:
+      - ObservableSkill: concepts/observable-skill.md
+  - Referência:
+      - LLM Routing & Multi-Provider: routing.md
+      - Cost Tracking & Token Economics: cost.md
+      - Latency Management: latency.md
+      - Guardrails & Governance: guardrails.md
+      - Compliance & Audit: compliance.md
+  - CLI: cli.md
